@@ -4,7 +4,7 @@ A screen reader mod for the Steam version of Castle Crashers. It speaks through
 your screen reader using Prism (NVDA, JAWS and others), or the Windows voice if
 none is running, and adds sounds so blind players can play by ear.
 
-**Download:** [the latest release](https://github.com/BlindChallengerX/CastleCrashers-Access/releases/latest)
+**Download:** [the latest version](https://github.com/BlindChallengerX/CastleCrashers-Access/releases/latest/download/CastleAccess.zip)
 (CastleAccess-0.7.4.zip).
 
 ## What you need
