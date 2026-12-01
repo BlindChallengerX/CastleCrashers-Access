@@ -1,4 +1,4 @@
-Castle Crashers Access, test build 0.7.4
+Castle Crashers Access, test build 0.7.7
 
 A screen reader mod for the Steam version of Castle Crashers. It speaks
 through your screen reader using Prism, and falls back to the Windows voice if
@@ -10,10 +10,102 @@ messages. In levels it has gameplay sounds: an enemy radar, wall and terrain
 sounds, guidance to exits, items, chests and princesses, and spoken enemy
 counts, boss health and low health.
 
-The story has been played with the mod from Home Castle through the Cyclops'
-Fortress. Past that point nothing has been checked yet: if you get further,
+The story has been played with the mod from Home Castle through the Desert
+and into the Alien Ship. Past that point nothing has been checked yet: if you get further,
 please send your log (see IF SOMETHING IS WRONG at the end), even when
 everything went well. It shows what the mod heard and said in each level.
+
+
+WHAT'S NEW IN 0.7.7
+
+- The mod now updates itself. Each time the game starts it checks for a
+  new version and downloads it while you play. You hear "Castle Crashers
+  Access update X is ready. It installs when you close the game." It is
+  installed when you quit, and the next start says "Castle Crashers Access
+  updated to version X." The check is logged in CastleAccess\update.log.
+  0.7.6 and older do not have this: install 0.7.7 by hand once with
+  Install.cmd, as before. To turn it off, put an empty file named noupdate
+  in the CastleAccess folder.
+- Games in other languages: menus stayed silent for the first minute in a
+  game set to Spanish (and other languages), until you went in and out of
+  menus. The mod waited for the English title screen. Menus now speak at
+  once in every language, and the Controller screen is read there too.
+- Settings values in other languages were read as strange symbols (for
+  example "Modo de ventana" followed by noise). They are now read as the
+  game shows them: "Ventana sin bordes", "Sí", "No".
+- All screen text (F4) in a Spanish game said "Intro" and "Esc" over and
+  over, drowning out everything else. Key labels next to menu choices are
+  no longer read, and a line said in the last few seconds is not repeated.
+- Lava World: the metal gate partway in was called "a big rock over a
+  secret cave". It is now "a metal gate", said as soon as you get near it
+  (the fire demons there never stop, so it does not wait for a quiet
+  moment): eat a sandwich, then hit the gate while you are big. "The gate
+  is broken" when it goes.
+- Lava World's Mini Volcano: "The Mini Volcano destroyed" when it is gone.
+  It is wide, so "Boss in reach" now comes when you stand against its side.
+  It was also listed twice on the right stick.
+- Lava World's end: the scene before the Necromancer is described, and the
+  way up the slanted climb after him points the right way. Beating him said
+  "destroyed"; now "defeated".
+- Pirate Ship: the opening scene is described.
+- Desert: arriving from the Pirate Ship, the mod sent you straight back out
+  to the world map (two exit boxes side by side there looked like one way
+  back and one way on). The boss at the end is now named, the alien saucer,
+  with a short briefing: one-hit aliens, it hovers, its health fills up
+  again, and it beams you up into the Alien Ship.
+- Alien Ship: laser boxes are named and announced. Hit one four times and
+  the laser walls it powers switch off.
+- Alien Ship laser walls: you start trapped between two of them, and two
+  more come later. "Laser walls cross every lane" is said when you first
+  meet them, and a low buzz comes from where the nearest one crosses your
+  lane, faster and louder as you get near. "The laser walls switched off"
+  when their box breaks; the broken box still blocks its own lane, so walk
+  on a lane above or below it.
+- A laser box beyond a laser wall (the first one, and the last) is
+  announced with how to break it: step into its lane, walk up to the wall,
+  and shoot it four times with the bow. Arrows reach about 40 steps.
+  "In reach" for a box you hit now needs you right in its lane; a little
+  off it, punches miss.
+- Alien Ship self-destruct: after the second laser box and its scene, a
+  countdown starts. "Self-destruct! About 40 seconds", with where the escape
+  hatches are, then 30, 20 and 10 seconds. Anyone not inside a hatch when
+  it ends dies. The hatches are now the level's exits, so Shift F3 and the
+  route guide lead there.
+- Keyboard and right stick lists: a few more things are named (the metal
+  gate, laser boxes).
+
+
+WHAT'S NEW IN 0.7.6
+
+- The Industrial Castle boss, the Industrial Machine, can be tracked. It is
+  built from parts, and each one is now in the bosses list on the right stick
+  with its health: the five electric posts, the mechanical hand and the gun
+  turret. Each part is announced the first time it appears (with a short
+  briefing on the whole fight), and again when it comes back (the turret
+  lowers and rises), with its health every quarter and "destroyed" at the end.
+- The red floor at both sides of the Industrial Machine burns you. A crackle
+  from that side grows faster and louder as you get near it, and turns fast
+  and loud once you are standing on it.
+
+
+WHAT'S NEW IN 0.7.5
+
+- Lava World's end boss is the Necromancer; the mod called him the Mini
+  Volcano. When a boss is beaten the mod now says so ("The Necromancer
+  defeated.") and drops him from the bosses list. Before, his body stayed
+  listed at 0 percent health, which looked like he was still alive.
+- Doors only a beefy player can break: after the game's "You aren't beefy
+  enough" the mod says how to eat a sandwich (pick it, eat it, then hit the
+  door while you are big).
+- Industrial Castle traps. The lower floor of the trap room is a dead end:
+  guns in its right-hand wall shoot poison along each lane. The way on is up
+  the ramp on the left, then right along a narrow walkway under six spiked
+  weights: a falling whistle as one drops, a thud as it lands, and a fast
+  beep when it is about to hit you. Walk under each one just after its thud.
+  A wooden crate after them needs a few hits to break. Then come six electric
+  walls across every lane, flashing in a wave. Each wall switching on gives a
+  buzz from where it crosses your lane; the wall in front of you is louder and
+  higher. Walk through right after it buzzes.
 
 
 WHAT'S NEW IN 0.7.4
