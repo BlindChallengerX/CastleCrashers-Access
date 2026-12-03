@@ -1,4 +1,4 @@
-Castle Crashers Access, test build 0.7.7
+Castle Crashers Access, test build 0.7.8
 
 A screen reader mod for the Steam version of Castle Crashers. It speaks
 through your screen reader using Prism, and falls back to the Windows voice if
@@ -14,6 +14,74 @@ The story has been played with the mod from Home Castle through the Desert
 and into the Alien Ship. Past that point nothing has been checked yet: if you get further,
 please send your log (see IF SOMETHING IS WRONG at the end), even when
 everything went well. It shows what the mod heard and said in each level.
+
+
+WHAT'S NEW IN 0.7.8
+
+- Your own keys: every mod key can be changed. Press Control F1 for the key
+  menu: up and down choose a command, right and left its first or second
+  key, Enter changes it (press the new key, with Control, Shift or Alt if
+  you like), Delete leaves it without a key, Backspace gives back its
+  default keys, and Escape closes the menu and saves. The last rows switch
+  "Controller presses stop speech" on or off and restore all default keys.
+  While the menu is open the game doesn't see your keys. The keys are kept
+  in CastleAccess\keys.ini, which you can also edit by hand. F1 reads your
+  keys as they are now.
+- The scanner has keys like Stardew Access: Page Down and Page Up step
+  through the things in the category, Home picks the first (nearest) and
+  End the last, and Control Page Down / Control Page Up change the category.
+  F8 and its Control and Shift versions still work too.
+- Audio Settings: the volume sliders say their level ("Music Volume: 90
+  percent") and the new level when you change it. Right past 100 percent
+  goes back to 0, as the game does.
+- Audio Settings said "9 items" and jumped from 4 of 9 to 9 of 9: the four
+  voice chat options are hidden while voice chat is off. Hidden rows are no
+  longer counted, so it is now 1 to 5 of 5, and F3 reads only what's there.
+- Controller presses now stop the speech, the way a key press does with a
+  screen reader: any button, trigger or D-pad press. The left stick does
+  too in menus and on the map, but not while you play a level (you hold it
+  all the time there). Switch this off in the key menu if you prefer.
+- Flooded Temple: the door at the end of the entrance was called "a big rock
+  over a secret cave" with sandwich advice. It is the temple door, and the
+  Horn opens it: "The temple door is shut... pick the Horn and blow it",
+  then "The temple door is open." The way through it is now the way on.
+- Inside the temple, the walking guide led you back out the entrance (the
+  temple's exits share numbers). It now leads on to Medusa's Lair.
+- Walking through an exit straight into the next part of a level no longer
+  keeps your old target.
+- Full Moon: the ladders between its three walkways weren't known to the
+  mod, so the guide had no way up. Near one you hear "A ladder up... stand at
+  its foot and hold up to climb", the guide leads to its foot and then up,
+  and "At the ladder: hold up to climb" if you stop there. Flowery Field's
+  ladder too.
+- F5: when a wall is between you and the nearest enemy (Medusa's Lair has a
+  snake waiting at the top of some stairs), it says where the way round
+  starts.
+- Bosses that sink into the ground and come back (the Corn Boss) were named
+  again every few seconds. Coming back up is now a short low swell from its
+  side; the name only after a longer absence. A boss that vanishes at almost
+  no health is called defeated.
+- The last of a group (a fish in the temple, a snake person in Medusa's
+  Lair) is no longer called a boss or "Medusa" just for being alone.
+- Two friends who join together are announced in one line. The enemy count
+  doesn't repeat the same number when one falls and the next arrives.
+- Snow World: the screen stops at four places until hidden enemies are
+  beaten. They hide in snow piles, which the mod didn't mention ("Clear",
+  and no way on). Now: "3 snow piles, ahead. An enemy hides in each: break
+  them all and beat the enemies to go on." Shift F3 and the right stick's
+  chests list lead to the nearby ones.
+- Ice Castle and Wizard Castle Indoors are rooms joined by doors. The guide
+  sent you to a door in another room that you can't walk to, past the exit
+  to the world map; and after a door it led you straight back through it.
+  Exits you can't walk to now come last, doors inside a level are called
+  "door to another room" ("the door you came in by" for the one behind
+  you), and each new room counts as a fresh start.
+- Wizard Castle Takeoff: the exit is high up on the flying castle, and the
+  guide pointed up into the wall with "Blocked" over and over. The briefing
+  now says to walk right to the castle, which carries you up; the guide
+  leads along instead of up, and stays quiet when nothing leads there yet.
+- Sounds: loud moments (many hits at once) were clipped, which crackles.
+  They now round off. The log lists which sounds played every 30 seconds.
 
 
 WHAT'S NEW IN 0.7.7
@@ -382,8 +450,9 @@ hitting it there. Enemy jumps and landings are quieter than yours.
 Alt+F6 turns hit, jump and landing sounds on or off (including the sound
 when you get hit; health is still spoken).
 
-Categories: flick the right stick down (or press Control+F8) for the next
-category and up (or Control+Shift+F8) for the previous one: exits, bosses,
+Categories: flick the right stick down (or press Control+Page Down, or
+Control+F8) for the next category and up (Control+Page Up, or
+Control+Shift+F8) for the previous one: exits, bosses,
 items, chests and princesses (and doors to break), animal orbs, shop and
 trainers. Empty ones are skipped, and you hear the name and how many, for
 example "Exits, 2". It starts on items.
@@ -393,8 +462,9 @@ health, for example Lava World's Mini Volcano. A boss moves, so the walking
 guide keeps following it; when it is close enough to hit you hear "Boss in
 reach", and the guide stays quiet until it gets away again.
 
-Then flick the right stick right (or press F8) to step to the next thing in
-that category, nearest first, and left (or Shift+F8) to go back. Each one is
+Then flick the right stick right (or press Page Down, or F8) to step to the
+next thing in that category, nearest first, and left (Page Up, or Shift+F8)
+to go back. Home jumps to the first (nearest) and End to the last. Each one is
 read with its number, for example "gold, 1 of 3, 5 steps right, in your
 lane", and becomes your target, so the walking guide leads you to it. The way
 back is always last among the exits. After the last one you hear "End of
@@ -533,7 +603,11 @@ Settings, Keyboard Settings (by default: arrows move, S light attack, D heavy
 attack, A jump, G use item, Shift magic, Control block, R and T change item,
 Escape pause; Enter plays a level on the world map).
 
+These are the default keys. Change any of them in the key menu (Control F1)
+or in CastleAccess\keys.ini; F1 always reads the keys you have now.
+
 F1   list the keys
+Control+F1  the key menu, to change the mod's keys
 F2   repeat the last thing spoken
 F3   read every item in the current menu
 F4   turn reading of all screen text on or off. Use this on screens that stay
@@ -546,8 +620,9 @@ F5   your health, level, skill points to spend, current item, the number of
 Shift+F5  the level briefing again
 Ctrl+F5   the combos you have, and the level of the next one
 F7 or left stick button   which enemies are left
-Control+F8 / Control+Shift+F8 or right stick flicked down / up   next / previous category
-F8 / Shift+F8 or right stick flicked right / left   next / previous thing in that category
+Control+Page Down / Control+Page Up, Control+F8 / Control+Shift+F8 or right stick flicked down / up   next / previous category
+Page Down / Page Up, F8 / Shift+F8 or right stick flicked right / left   next / previous thing in that category
+Home / End   first (nearest) / last thing in that category
 F6   turn gameplay sounds on or off
 Shift+F6  turn the wall hum on or off
 Ctrl+F6   turn pickup sounds on or off

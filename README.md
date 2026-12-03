@@ -5,7 +5,7 @@ your screen reader using Prism (NVDA, JAWS and others), or the Windows voice if
 none is running, and adds gameplay sounds.
 
 **Download:** [the latest version](https://github.com/BlindChallengerX/CastleCrashers-Access/releases/latest/download/CastleAccess.zip)
-(CastleAccess-0.7.7.zip). From 0.7.7 on, the mod updates itself: it downloads a new version while you play and installs it when you close the game.
+(CastleAccess-0.7.8.zip). From 0.7.7 on, the mod updates itself: it downloads a new version while you play and installs it when you close the game.
 
 ## What you need
 
@@ -24,12 +24,13 @@ explains every key and sound.
   world map and its paths, the stats screen, the level results.
 - The shops, the Weapon Frog and the Animal Ark: each item, weapon and animal
   read with its price, stats or what it does.
-- Items, weapons and pickups lying around, read and found by sound; F8 steps
-  through them.
+- Items, weapons and pickups lying around, read and found by sound; Page Down and
+  Page Up step through them.
 - In levels: an enemy radar, boss names, health and attack callouts, wall hums
   and terrain sounds, and a walking guide (Shift+F3) whose clicks lead you
   around walls (you do the walking) to exits, chests, princesses and items, with hints for gates, ledges, drops
   and climbs.
+- Every mod key can be changed in the key menu (Control F1).
 - Online co-op: the lobby is read, and the mod follows your own character.
 - Briefings for each level and its special parts, such as the catapults and
   the chases.
@@ -37,7 +38,8 @@ explains every key and sound.
 ## Status and reporting problems
 
 This is a test build. The story has been played with the mod from Home Castle
-through the Cyclops' Fortress; past that point nothing has been checked yet.
+into the Wizard Castle. Not checked yet: the Ice Castle boss, the Wizard
+Castle's boss rooms and the final battle.
 Logs from further on are very welcome, even when everything went well.
 
 Please post on the forum or open an issue with `CastleAccess\castle_access.log`
